@@ -8,9 +8,9 @@
     />
     <meta
       name="description"
-      content="Portfolio pribadi pecinta supermoto dan otomotif. Dua roda, banyak cerita."
+      content="Portfolio pribadi Bang Hanss - pecinta supermoto dan otomotif."
     />
-    <title>Supermoto Garage | My Portfolio</title>
+    <title>Supermoto Garage | Bang Hanss</title>
 
     <link
       rel="preconnect"
@@ -22,7 +22,7 @@
       crossorigin
     />
     <link
-      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
 
@@ -33,14 +33,33 @@
   </head>
 
   <body>
-    <header class="navbar">
+    <!-- Navbar -->
+    <header
+      class="navbar"
+      id="top"
+    >
       <div class="container nav-container">
         <a
           href="#home"
           class="logo"
+          ><span>Bang</span> Hanss.</a
         >
-          <span>Bang</span> Hanss.
-        </a>
+
+        <input
+          type="checkbox"
+          id="nav-toggle"
+          class="nav-toggle"
+          aria-label="Buka menu navigasi"
+        />
+        <label
+          for="nav-toggle"
+          class="hamburger"
+          aria-hidden="true"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
 
         <nav class="nav-menu">
           <a href="#home">Home</a>
@@ -51,12 +70,17 @@
         </nav>
 
         <a
-          href="#contact"
+          href="https://instagram.com/bagsraihn_"
+          target="_blank"
+          rel="noopener noreferrer"
           class="nav-button"
-          >Let's Ride</a
         >
+          Let's Ride
+        </a>
       </div>
     </header>
+
+    <!-- Hero -->
     <section
       class="hero"
       id="home"
@@ -71,22 +95,19 @@
           <span>JANGAN KENDOR.</span>
         </h1>
 
-        <p class="hero-description">Bukan cuma soal motor, tapi tentang hobi, kebebasan, dan cerita di setiap perjalanan. Dua roda, satu passion, banyak pengalaman.</p>
+        <p class="hero-description">Dua roda, satu passion, banyak cerita di setiap perjalanan.</p>
 
         <div class="hero-buttons">
           <a
             href="#projects"
             class="btn btn-primary"
+            >LIHAT MOTOR GUE</a
           >
-            LIHAT MOTOR GUE
-          </a>
-
           <a
             href="#about"
             class="btn btn-outline"
+            >KENALAN DULU</a
           >
-            KENALAN DULU
-          </a>
         </div>
 
         <div class="hero-bottom">
@@ -95,45 +116,48 @@
         </div>
       </div>
     </section>
+
+    <!-- About -->
     <section
       class="about section-padding"
       id="about"
     >
       <div class="container">
         <div class="section-heading">
-          <p class="section-label">01 / TENTANG SAYA</p>
+          <p class="section-label">TENTANG SAYA</p>
           <h2>BUKAN CUMA <span>HOBI BIASA.</span></h2>
         </div>
 
         <div class="about-grid">
-          <div class="about-image">
+          <a
+            href="#lb-about"
+            class="about-image"
+            title="Klik untuk zoom foto"
+          >
             <img
               src="img/foto2.jpg"
               alt="Motor supermoto tampak samping"
             />
             <div class="image-caption">MY LIFE, MY RIDE.</div>
-          </div>
+            <span class="zoom-badge">ZOOM</span>
+          </a>
 
           <div class="about-content">
             <h3>HALO, BRO!</h3>
 
-            <p>Gue adalah orang yang suka dunia otomotif, terutama motor supermoto. Buat gue, motor bukan sekadar kendaraan buat pergi dari satu tempat ke tempat lain.</p>
+            <p>Gue pecinta otomotif, terutama motor supermoto. Buat gue, motor bukan sekadar alat transportasi, tapi soal kebebasan dan cerita di jalan.</p>
 
-            <p>Ada keseruan tersendiri saat riding, ngobrol bareng teman satu hobi, ngulik motor, sampai menjelajahi jalanan baru. Setiap perjalanan selalu punya cerita.</p>
-
-            <p>Lewat website ini, gue mau berbagi sedikit tentang hobi, motor, dan hal-hal yang gue suka di dunia supermoto.</p>
+            <p>Mulai dari riding santai, ngulik tampilan motor, sampai explore rute baru bareng teman satu hobi — semuanya gue dokumentasikan di sini.</p>
 
             <div class="about-stats">
               <div class="stat-item">
                 <h4>100%</h4>
                 <p>PASSION</p>
               </div>
-
               <div class="stat-item">
                 <h4>2W</h4>
                 <p>DUA RODA</p>
               </div>
-
               <div class="stat-item">
                 <h4>∞</h4>
                 <p>GAS TERUS</p>
@@ -143,15 +167,16 @@
         </div>
       </div>
     </section>
+
+    <!-- Skills -->
     <section
       class="skills section-padding"
       id="skills"
     >
       <div class="container">
         <div class="section-heading">
-          <p class="section-label">02 / YANG GUE SUKA</p>
+          <p class="section-label">YANG GUE SUKA</p>
           <h2>HOBI, SKILL, DAN <span>ADRENALIN.</span></h2>
-          <p class="section-subtitle">Beberapa hal yang bikin gue betah di dunia otomotif.</p>
         </div>
 
         <div class="skills-grid">
@@ -159,115 +184,147 @@
             <div class="skill-number">01</div>
             <div class="skill-icon">🏍️</div>
             <h3>RIDING SKILL</h3>
-            <p>Suka riding dan terus belajar meningkatkan kemampuan berkendara dengan aman dan nyaman.</p>
+            <p>Terus melatih skill riding yang aman, nyaman, dan terkontrol.</p>
           </div>
 
           <div class="skill-card">
             <div class="skill-number">02</div>
             <div class="skill-icon">🔧</div>
             <h3>OTAK ATIK MOTOR</h3>
-            <p>Senang mengenal bagian motor, merawat kendaraan, dan memperhatikan detail tampilannya.</p>
+            <p>Merawat mesin, ngulik bagian motor, dan jaga detail tampilan.</p>
           </div>
 
           <div class="skill-card">
             <div class="skill-number">03</div>
             <div class="skill-icon">📸</div>
-            <h3>PHOTO & CONTENT</h3>
-            <p>Suka mengabadikan momen motor, bikin foto, dan membagikan cerita seputar otomotif.</p>
+            <h3>PHOTO &amp; CONTENT</h3>
+            <p>Mengabadikan angle terbaik dan momen seru seputar otomotif.</p>
           </div>
 
           <div class="skill-card">
             <div class="skill-number">04</div>
             <div class="skill-icon">🛣️</div>
             <h3>EXPLORE JALANAN</h3>
-            <p>Menikmati perjalanan, mencari suasana baru, dan menambah pengalaman bersama teman.</p>
+            <p>Cari suasana baru dan nikmati perjalanan bareng teman-teman.</p>
           </div>
         </div>
       </div>
     </section>
+
+    <!-- Gallery -->
     <section
       class="projects section-padding"
       id="projects"
     >
       <div class="container">
         <div class="section-heading">
-          <p class="section-label">03 / GALERI MOTOR GUE</p>
+          <p class="section-label">GALERI MOTOR GUE</p>
           <h2>INI MOTOR GUE. <span>INI CERITA GUE.</span></h2>
-          <p class="section-subtitle">Beberapa sudut dan momen dari motor kesayangan.</p>
         </div>
 
         <div class="gallery-grid">
-          <div class="gallery-item gallery-wide">
+          <a
+            href="#lb-1"
+            class="gallery-item gallery-wide"
+          >
             <img
               src="img/foto3.jpg"
               alt="Foto utama motor supermoto"
             />
             <div class="gallery-overlay">
-              <span>01 / MY MAIN BIKE</span>
-              <h3>THE MAIN RIDE</h3>
+              <h3>DUAL RIDE AT THE BEACH</h3>
             </div>
-          </div>
+            <span class="zoom-badge">ZOOM</span>
+          </a>
 
-          <div class="gallery-item">
+          <a
+            href="#lb-2"
+            class="gallery-item"
+          >
             <img
               src="img/supermoto1.jpg"
               alt="Motor supermoto tampak samping"
             />
             <div class="gallery-overlay">
-              <span>02 / SIDE LOOK</span>
-              <h3>SIDE VIEW</h3>
+              <h3>MINIATURE & 3D BLUEPRINT</h3>
             </div>
-          </div>
+            <span class="zoom-badge">ZOOM</span>
+          </a>
 
-          <div class="gallery-item">
+          <a
+            href="#lb-3"
+            class="gallery-item"
+          >
             <img
               src="img/supermoto2.jpg"
               alt="Motor supermoto tampak depan"
             />
             <div class="gallery-overlay">
-              <span>03 / FRONT LOOK</span>
-              <h3>FRONT VIEW</h3>
+              <h3>NIGHT STAND</h3>
             </div>
-          </div>
+            <span class="zoom-badge">ZOOM</span>
+          </a>
 
-          <div class="gallery-item">
+          <a
+            href="#lb-4"
+            class="gallery-item"
+          >
             <img
               src="img/supermoto3.jpg"
               alt="Detail bagian motor"
             />
             <div class="gallery-overlay">
-              <span>04 / SMALL DETAILS</span>
-              <h3>THE DETAILS</h3>
+              <h3>EXHAUST & SKYLINE</h3>
             </div>
-          </div>
+            <span class="zoom-badge">ZOOM</span>
+          </a>
 
-          <div class="gallery-item gallery-wide">
+          <a
+            href="#lb-5"
+            class="gallery-item"
+          >
+            <img
+              src="img/supermoto.jpg"
+              alt="Foto tambahan motor supermoto"
+            />
+            <div class="gallery-overlay">
+              <h3>DAYLIGHT HEADLAMP</h3>
+            </div>
+            <span class="zoom-badge">ZOOM</span>
+          </a>
+
+          <a
+            href="#lb-6"
+            class="gallery-item gallery-wide"
+          >
             <img
               src="img/foto1.jpg"
               alt="Momen riding bersama teman"
             />
             <div class="gallery-overlay">
-              <span>05 / RIDE WITH THE CREW</span>
-              <h3>GOOD TIMES, GOOD RIDES</h3>
+              <h3>BLUE STANCE</h3>
             </div>
-          </div>
+            <span class="zoom-badge">ZOOM</span>
+          </a>
         </div>
       </div>
     </section>
+
+    <!-- Contact -->
     <section
       class="contact section-padding"
       id="contact"
     >
       <div class="container">
         <div class="contact-content">
-          <p class="section-label">04 / KONTAK GUE</p>
-
+          <p class="section-label">KONTAK GUE</p>
           <h2>GAS <span>KENALAN?</span></h2>
-
-          <p>Punya hobi supermoto juga? Atau sekadar mau ngobrol soal otomotif? Santai bro, langsung hubungi gue!</p>
+          <p>Suka supermoto atau mau ngobrol soal otomotif? Langsung DM Instagram gue.</p>
 
           <a
-            href="mailto:yourname@email.com"
+            href="https://instagram.com/bagsraihn_"
+            target="_blank"
+            rel="noopener noreferrer"
             class="btn btn-primary"
           >
             HUBUNGI GUE
@@ -275,37 +332,359 @@
 
           <div class="contact-info">
             <div>
-              <span>EMAIL</span>
-              <p>reinabagas@email.com</p>
+              <span>INSTAGRAM</span>
+              <p>@bagsraihn_</p>
             </div>
-
             <div>
               <span>DOMISILI</span>
               <p>INDONESIA</p>
             </div>
-
             <div>
               <span>INTEREST</span>
-              <p>SUPERMOTO & AUTOMOTIVE</p>
+              <p>SUPERMOTO &amp; AUTOMOTIVE</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- Footer -->
     <footer class="footer">
       <div class="container footer-content">
         <a
           href="#home"
           class="logo"
+          ><span>SM</span> GARAGE.</a
         >
-          <span>SM</span> GARAGE.
-        </a>
-
         <p>DUA RODA, BANYAK CERITA.</p>
-
-        <p class="copyright">© 2026 MY SUPERMOTO PORTFOLIO. ALL RIGHTS RESERVED.</p>
+        <p class="copyright">© 2026 BANG HANSS SUPERMOTO GARAGE.</p>
       </div>
     </footer>
+
+    <!-- Back to Top -->
+    <a
+      href="#top"
+      class="back-to-top"
+      aria-label="Kembali ke atas"
+      >↑</a
+    >
+
+    <!-- Lightbox Modals (CSS :target + Click-to-Zoom Detail) -->
+    <div
+      id="lb-about"
+      class="lightbox"
+    >
+      <a
+        href="#about"
+        class="lightbox-backdrop"
+        aria-label="Tutup"
+      ></a>
+      <div class="lightbox-box">
+        <input
+          type="checkbox"
+          id="zoom-about"
+          class="zoom-check"
+        />
+        <label
+          for="zoom-about"
+          class="zoom-label"
+          title="Klik untuk zoom detail"
+        >
+          <img
+            src="img/foto2.jpg"
+            alt="Motor supermoto tampak samping"
+          />
+        </label>
+        <a
+          href="#about"
+          class="lightbox-close"
+          aria-label="Tutup"
+          >&times;</a
+        >
+        <p>MY LIFE, MY RIDE</p>
+      </div>
+    </div>
+
+    <div
+      id="lb-1"
+      class="lightbox"
+    >
+      <a
+        href="#projects"
+        class="lightbox-backdrop"
+        aria-label="Tutup"
+      ></a>
+      <div class="lightbox-box">
+        <a
+          href="#lb-6"
+          class="lightbox-arrow prev"
+          aria-label="Sebelumnya"
+          >&#10094;</a
+        >
+        <input
+          type="checkbox"
+          id="zoom-1"
+          class="zoom-check"
+        />
+        <label
+          for="zoom-1"
+          class="zoom-label"
+          title="Klik untuk zoom detail"
+        >
+          <img
+            src="img/foto3.jpg"
+            alt="Foto utama motor supermoto"
+          />
+        </label>
+        <a
+          href="#lb-2"
+          class="lightbox-arrow next"
+          aria-label="Berikutnya"
+          >&#10095;</a
+        >
+        <a
+          href="#projects"
+          class="lightbox-close"
+          aria-label="Tutup"
+          >&times;</a
+        >
+        <p>01 / THE MAIN RIDE</p>
+      </div>
+    </div>
+
+    <div
+      id="lb-2"
+      class="lightbox"
+    >
+      <a
+        href="#projects"
+        class="lightbox-backdrop"
+        aria-label="Tutup"
+      ></a>
+      <div class="lightbox-box">
+        <a
+          href="#lb-1"
+          class="lightbox-arrow prev"
+          aria-label="Sebelumnya"
+          >&#10094;</a
+        >
+        <input
+          type="checkbox"
+          id="zoom-2"
+          class="zoom-check"
+        />
+        <label
+          for="zoom-2"
+          class="zoom-label"
+          title="Klik untuk zoom detail"
+        >
+          <img
+            src="img/supermoto1.jpg"
+            alt="Motor supermoto tampak samping"
+          />
+        </label>
+        <a
+          href="#lb-3"
+          class="lightbox-arrow next"
+          aria-label="Berikutnya"
+          >&#10095;</a
+        >
+        <a
+          href="#projects"
+          class="lightbox-close"
+          aria-label="Tutup"
+          >&times;</a
+        >
+        <p>02 / SIDE VIEW</p>
+      </div>
+    </div>
+
+    <div
+      id="lb-3"
+      class="lightbox"
+    >
+      <a
+        href="#projects"
+        class="lightbox-backdrop"
+        aria-label="Tutup"
+      ></a>
+      <div class="lightbox-box">
+        <a
+          href="#lb-2"
+          class="lightbox-arrow prev"
+          aria-label="Sebelumnya"
+          >&#10094;</a
+        >
+        <input
+          type="checkbox"
+          id="zoom-3"
+          class="zoom-check"
+        />
+        <label
+          for="zoom-3"
+          class="zoom-label"
+          title="Klik untuk zoom detail"
+        >
+          <img
+            src="img/supermoto2.jpg"
+            alt="Motor supermoto tampak depan"
+          />
+        </label>
+        <a
+          href="#lb-4"
+          class="lightbox-arrow next"
+          aria-label="Berikutnya"
+          >&#10095;</a
+        >
+        <a
+          href="#projects"
+          class="lightbox-close"
+          aria-label="Tutup"
+          >&times;</a
+        >
+        <p>03 / FRONT VIEW</p>
+      </div>
+    </div>
+
+    <div
+      id="lb-4"
+      class="lightbox"
+    >
+      <a
+        href="#projects"
+        class="lightbox-backdrop"
+        aria-label="Tutup"
+      ></a>
+      <div class="lightbox-box">
+        <a
+          href="#lb-3"
+          class="lightbox-arrow prev"
+          aria-label="Sebelumnya"
+          >&#10094;</a
+        >
+        <input
+          type="checkbox"
+          id="zoom-4"
+          class="zoom-check"
+        />
+        <label
+          for="zoom-4"
+          class="zoom-label"
+          title="Klik untuk zoom detail"
+        >
+          <img
+            src="img/supermoto3.jpg"
+            alt="Detail bagian motor"
+          />
+        </label>
+        <a
+          href="#lb-5"
+          class="lightbox-arrow next"
+          aria-label="Berikutnya"
+          >&#10095;</a
+        >
+        <a
+          href="#projects"
+          class="lightbox-close"
+          aria-label="Tutup"
+          >&times;</a
+        >
+        <p>04 / THE DETAILS</p>
+      </div>
+    </div>
+
+    <div
+      id="lb-5"
+      class="lightbox"
+    >
+      <a
+        href="#projects"
+        class="lightbox-backdrop"
+        aria-label="Tutup"
+      ></a>
+      <div class="lightbox-box">
+        <a
+          href="#lb-4"
+          class="lightbox-arrow prev"
+          aria-label="Sebelumnya"
+          >&#10094;</a
+        >
+        <input
+          type="checkbox"
+          id="zoom-5"
+          class="zoom-check"
+        />
+        <label
+          for="zoom-5"
+          class="zoom-label"
+          title="Klik untuk zoom detail"
+        >
+          <img
+            src="img/supermoto.jpg"
+            alt="Foto tambahan motor supermoto"
+          />
+        </label>
+        <a
+          href="#lb-6"
+          class="lightbox-arrow next"
+          aria-label="Berikutnya"
+          >&#10095;</a
+        >
+        <a
+          href="#projects"
+          class="lightbox-close"
+          aria-label="Tutup"
+          >&times;</a
+        >
+        <p>05 / STREET VIBE</p>
+      </div>
+    </div>
+
+    <div
+      id="lb-6"
+      class="lightbox"
+    >
+      <a
+        href="#projects"
+        class="lightbox-backdrop"
+        aria-label="Tutup"
+      ></a>
+      <div class="lightbox-box">
+        <a
+          href="#lb-5"
+          class="lightbox-arrow prev"
+          aria-label="Sebelumnya"
+          >&#10094;</a
+        >
+        <input
+          type="checkbox"
+          id="zoom-6"
+          class="zoom-check"
+        />
+        <label
+          for="zoom-6"
+          class="zoom-label"
+          title="Klik untuk zoom detail"
+        >
+          <img
+            src="img/foto1.jpg"
+            alt="Momen riding bersama teman"
+          />
+        </label>
+        <a
+          href="#lb-1"
+          class="lightbox-arrow next"
+          aria-label="Berikutnya"
+          >&#10095;</a
+        >
+        <a
+          href="#projects"
+          class="lightbox-close"
+          aria-label="Tutup"
+          >&times;</a
+        >
+        <p>06 / GOOD TIMES, GOOD RIDES</p>
+      </div>
+    </div>
   </body>
 </html>
